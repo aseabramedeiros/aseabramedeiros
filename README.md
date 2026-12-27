@@ -34,19 +34,21 @@ This dimension encompasses data provenance, privacy, traceability, and governanc
 
 **Overarching objective — Trustworthy Decision Support:** Enable better-informed human decisions through semantically grounded, explainable, and auditable knowledge.
 
-**Application domains:** Risk assessment (including cybersecurity criticality), academic research and evaluation, recommendation systems, and exploratory research in healthcare and clinical decision support. These domains represent different applications of the broader research agenda, rather than restrictions on its scope.
+**Decision support applications:** Risk assessment (including cybersecurity criticality), academic research and evaluation, and recommendation systems. These domains represent different applications of the broader research agenda, rather than restrictions on its scope.
+
+My research also encompasses healthcare-related data, including a study based on documents from the World Health Organization (WHO), in the context of Data Observability & Transparency.
 
 ## Research Projects
 
 | Project | Research focus |
 |---|---|
 | **KOA** | Knowledge construction and exploration for decision support through formal decision models, ontology-grounded knowledge, and executable semantic bridges; evaluated in cybersecurity criticality assessment. |
-| **RDBScore** | Assessment of relational database design through deterministic analysis, neural interpretation, and neuro-symbolic reasoning. |
-| **Surveillance Capitalism** | Empirical investigation of otherwise opaque web data collection and transmission, third-party tracking, privacy, and data-flow transparency. |
-| **SemantriX** | Explainable retrieval-augmented generation using semantic and evidential grounding. |
 | **CORE** | Context-oriented reasoning and explanation over knowledge graphs. |
-| **Contrato360** | LLM-assisted question answering over contract documents and structured data through RAG, Text-to-SQL, and agent orchestration. |
+| **RDBScore** | Assessment of relational database design through deterministic analysis, neural interpretation, and neuro-symbolic reasoning. |
+| **SemantriX** | Explainable retrieval-augmented generation using semantic and evidential grounding. |
 | **IntelliAgent BI** | Agent-based business intelligence integrating documents, structured data, visualization, and analytical capabilities for contract management and decision support. |
+| **Contrato360** | LLM-assisted question answering over contract documents and structured data through RAG, Text-to-SQL, and agent orchestration. |
+| **Surveillance Capitalism** | Empirical investigation of otherwise opaque web data collection and transmission, third-party tracking, privacy, and data-flow transparency, including related research involving WHO documents. |
 
 The public research portfolio is being consolidated, including source code, experimental artifacts, documentation, and reproducible examples where disclosure is permitted.
 
@@ -56,7 +58,7 @@ My research on decision support originated in Contrato360, an AI-assisted enviro
 
 These challenges motivated my doctoral investigation of the construction and exploration of decision-supporting knowledge. Through Semantic Unpacking, Ontological Unpacking, Semantic Onboarding, Semantic Bridging, and neuro-symbolic knowledge exploration, the methodology connects explicit decision requirements to organizational evidence. Its primary case study addresses cybersecurity criticality assessment of IT service contracts.
 
-This trajectory provides a foundation for knowledge-driven decision support beyond the original case study, including academic research and evaluation, recommendation systems, and exploratory clinical applications. Across these domains, the central challenge is to make decision semantics explicit and establish meaningful connections between decision requirements and evidence.
+This trajectory provides a foundation for knowledge-driven decision support beyond the original case study, including academic research and evaluation and recommendation systems. Across these domains, the central challenge is to make decision semantics explicit and establish meaningful connections between decision requirements and evidence.
 
 ## Selected Research and Recognition
 
@@ -101,10 +103,7 @@ For further publications and bibliographic information, see [Google Scholar](htt
 - Ontology-grounded knowledge construction, semantic bridging, and neuro-symbolic reasoning for explainable decision support across domains.
 - Exploration of decision support in risk assessment, academic research and evaluation, and recommendation systems.
 - Explainable and evidence-grounded assessment of data and database quality.
-- Exploratory research on knowledge-driven clinical decision support, connecting clinical decision requirements to heterogeneous evidence while preserving provenance, uncertainty, and the distinction between formal inference and neural interpretation.
 - Investigation of data observability and transparency, privacy, governance, and the ethical implications of data-intensive systems.
-
-The clinical decision support direction is exploratory research, not a clinically validated system.
 
 ## Academic Background
 
@@ -117,9 +116,17 @@ The clinical decision support direction is exploratory research, not a clinicall
 
 ## Technical Expertise
 
-**Data engineering:** relational databases, SQL, data warehouses, data lakes, distributed data processing, AWS, Apache Spark, Hadoop, and analytical platforms.
+**Database Systems:** data modeling, database management, performance tuning, relational databases, and SQL.
 
-**Knowledge engineering and AI:** Python, SWI-Prolog, ontologies, knowledge graphs, logic-based reasoning, large language models, RAG, text-to-SQL, and intelligent agents.
+**Data Engineering:** ETL, data integration, data pipelines, data warehouses, data lakes, distributed data processing, AWS, Apache Spark, Hadoop, and analytical platforms.
+
+**DataOps:** pipeline orchestration, automation, CI/CD, data quality, and monitoring.
+
+**Machine Learning:** regression, classification, clustering, dimensionality reduction, and model evaluation.
+
+**MLOps:** model lifecycle management, reproducible experimentation, deployment, and monitoring.
+
+**Knowledge Engineering and AI:** Python, SWI-Prolog, ontologies, knowledge graphs, logic-based reasoning, large language models, RAG, text-to-SQL, and intelligent agents.
 
 ## Contact
 
