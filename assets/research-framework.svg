@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1040" height="760" viewBox="0 0 1040 760" role="img" aria-labelledby="title desc">
   <title id="title">Research Portfolio — Conceptual Framework</title>
-  <desc id="desc">Data Observability and Transparency spans Data Engineering, Knowledge Engineering, Artificial Intelligence, Knowledge-Driven Risk Assessment and Trustworthy Decision Support. Healthcare is an exploratory research direction.</desc>
+  <desc id="desc">Data Observability and Transparency spans Data Engineering, Knowledge Engineering, Artificial Intelligence, Modeling Complex Decision Domains and Trustworthy Decision Support. Applications include risk assessment, academic research and evaluation, recommendation systems, and healthcare as an exploratory research direction.</desc>
   <defs>
     <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 Z" fill="#526477"/></marker>
   </defs>
@@ -37,12 +37,14 @@
       <path d="M603 253 V377" marker-end="url(#arrow)"/>
     </g>
     <rect x="191" y="380" width="824" height="130" rx="14" fill="#edf5fe" stroke="#4779b5" stroke-width="2"/>
-    <text x="603" y="435" font-size="30" font-weight="700">Knowledge-Driven Risk Assessment</text>
-    <text x="603" y="470" font-size="21" fill="#526477">Evidence · Reasoning · Uncertainty</text>
+    <text x="603" y="421" font-size="30" font-weight="700">Modeling Complex Decision Domains</text>
+    <text x="603" y="451" font-size="20" fill="#526477">Concepts · Criteria · Axioms · Constraints</text>
+    <text x="603" y="480" font-size="20" fill="#526477">Semantic Grounding in Heterogeneous Evidence</text>
     <path d="M603 510 V578" stroke="#526477" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
     <rect x="191" y="581" width="824" height="141" rx="14" fill="#e9f8f3" stroke="#169b83" stroke-width="2"/>
-    <text x="603" y="632" font-size="33" font-weight="700">Trustworthy Decision Support</text>
-    <text x="603" y="674" font-size="22" fill="#167a68">Enterprise · Cybersecurity · Healthcare*</text>
-    <text x="603" y="700" font-size="14" fill="#526477">* Exploratory research direction</text>
+    <text x="603" y="620" font-size="32" font-weight="700">Trustworthy Decision Support</text>
+    <text x="603" y="650" font-size="20" fill="#167a68">Risk Assessment · Academic Research &amp; Evaluation</text>
+    <text x="603" y="677" font-size="20" fill="#167a68">Recommendation Systems · Healthcare*</text>
+    <text x="603" y="701" font-size="14" fill="#526477">* Exploratory research direction</text>
   </g>
 </svg>
