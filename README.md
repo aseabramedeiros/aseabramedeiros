@@ -42,13 +42,13 @@ My research also encompasses healthcare-related data, including a study based on
 
 | Project | Research focus |
 |---|---|
-| **KOA** | Knowledge construction and exploration for decision support through formal decision models, ontology-grounded knowledge, and executable semantic bridges; evaluated in cybersecurity criticality assessment. |
-| **CORE** | Context-oriented reasoning and explanation over knowledge graphs. |
-| **RDBScore** | Assessment of relational database design through deterministic analysis, neural interpretation, and neuro-symbolic reasoning. |
-| **SemantriX** | Explainable retrieval-augmented generation using semantic and evidential grounding. |
+| **[KOA](https://github.com/aseabramedeiros/koa)** | Knowledge construction and exploration for decision support through formal decision models, ontology-grounded knowledge, and executable semantic bridges; evaluated in cybersecurity criticality assessment. |
+| **[CORE](https://github.com/aseabramedeiros/core)** | Context-oriented reasoning and explanation over knowledge graphs. |
+| **[RDBScore](https://github.com/aseabramedeiros/rdbscore)** | Assessment of relational database design through deterministic analysis, neural interpretation, and neuro-symbolic reasoning. |
+| **[SemantriX](https://github.com/aseabramedeiros/semantrix)** | Explainable retrieval-augmented generation using semantic and evidential grounding. |
 | **IntelliAgent BI** | Agent-based business intelligence integrating documents, structured data, visualization, and analytical capabilities for contract management and decision support. |
 | **Contrato360** | LLM-assisted question answering over contract documents and structured data through RAG, Text-to-SQL, and agent orchestration. |
-| **Surveillance Capitalism** | Empirical investigation of otherwise opaque web data collection and transmission, third-party tracking, privacy, and data-flow transparency, including related research involving WHO documents. |
+| **[Surveillance Capitalism](https://github.com/aseabramedeiros/surveillance_capitalism)** | Empirical investigation of otherwise opaque web data collection and transmission, third-party tracking, privacy, and data-flow transparency, including related research involving WHO documents. |
 
 The public research portfolio is being consolidated, including source code, experimental artifacts, documentation, and reproducible examples where disclosure is permitted.
 
