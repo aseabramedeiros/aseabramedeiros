@@ -46,8 +46,8 @@ My research also encompasses healthcare-related data, including a study based on
 | **[CORE](https://github.com/aseabramedeiros/core)** | Context-oriented reasoning and explanation over knowledge graphs. |
 | **[RDBScore](https://github.com/aseabramedeiros/rdbscore)** | Assessment of relational database design through deterministic analysis, neural interpretation, and neuro-symbolic reasoning. |
 | **[SemantriX](https://github.com/aseabramedeiros/semantrix)** | Explainable retrieval-augmented generation using semantic and evidential grounding. |
-| **IntelliAgent BI** | Agent-based business intelligence integrating documents, structured data, visualization, and analytical capabilities for contract management and decision support. |
-| **Contrato360** | LLM-assisted question answering over contract documents and structured data through RAG, Text-to-SQL, and agent orchestration. |
+| **[Polyglot Data Architectures](https://github.com/aseabramedeiros/polyglot_data_architectures)** | Integration of heterogeneous data models, storage systems, and computational paradigms through polyglot persistence, modeling, and computing. |
+| **[Contrato360 / IntelliAgent](https://github.com/aseabramedeiros/contrato360)** | LLM-assisted question answering and agent-based business intelligence over contract documents and structured data, integrating RAG, Text-to-SQL, visualization, and analytical capabilities for decision support. |
 | **[Surveillance Capitalism](https://github.com/aseabramedeiros/surveillance_capitalism)** | Empirical investigation of otherwise opaque web data collection and transmission, third-party tracking, privacy, and data-flow transparency, including related research involving WHO documents. |
 
 The public research portfolio is being consolidated, including source code, experimental artifacts, documentation, and reproducible examples where disclosure is permitted.
