@@ -68,6 +68,8 @@ Ph.D. thesis — Pontifical Catholic University of Rio de Janeiro (PUC-Rio), 202
 
 Research on the construction, formalization, semantic connection, and exploration of knowledge to support explainable and auditable organizational decisions, evaluated through a real-world cybersecurity criticality assessment case study.
 
+[Read the full doctoral thesis (PDF)](https://github.com/aseabramedeiros/koa/blob/main/docs/Constructing_and_Exploring_Knowledge_for_Decision_Support.pdf)
+
 ### Business Intelligence for Contract Management using Large Language Models and AI Agents
 
 Antony Seabra et al. — ICSBT 2025.
